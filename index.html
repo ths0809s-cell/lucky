@@ -1,14 +1,50 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>세상의 모든 신, 당신의 수호신은?</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <div class="container">
+        <header>
+            <h1>세상의 모든 신, 당신의 수호신은?</h1>
+            <p>신화와 생년월일을 입력하고, 전 세계 신화 속 당신만의 수호신을 찾아보세요!</p>
+        </header>
+        
+        <main>
+            <div class="input-container">
+                <select id="country">
+                    <option value="all">모든 신화 (무작위)</option>
+                    <option value="korea">한국</option>
+                    <option value="greece">그리스</option>
+                    <option value="norse">북유럽</option>
+                    <option value="egypt">이집트</option>
+                    <option value="roman">로마</option>
+                </select>
+                <input type="date" id="birthdate">
+                <button id="find-guardian">수호신 찾기</button>
+            </div>
+
+            <div id="result-container"></div>
+
+            <div class="ad-placeholder">
+                <p>광고 영역</p>
+            </div>
+
+            <section class="content-section">
+                <h2>전 세계의 신화, 그리고 당신</h2>
+                <p>인류의 역사는 신화와 함께했습니다. 각 문화권은 고유한 신들의 이야기를 통해 세상의 이치와 인간의 삶을 설명해왔습니다. 그리스의 올림포스 신들부터 북유럽의 용맹한 신들, 이집트의 신비로운 신들, 그리고 우리 땅을 지켜온 무속의 신들까지, 그 이야기는 오늘날까지도 우리에게 깊은 영감을 줍니다.</p>
+                <p>어쩌면, 당신의 내면에도 고대의 신과 연결된 특별한 에너지가 잠들어 있을지 모릅니다. 당신의 국가와 생년월일에 담긴 비밀을 통해, 광대한 신화의 세계 속에서 당신을 가장 닮은 수호신을 만나보세요.</p>
+            </section>
+        </main>
+
+        <footer>
+            <a href="about.html">소개</a>
+            <a href="privacy.html">개인정보처리방침</a>
+        </footer>
+    </div>
 </body>
 </html>
